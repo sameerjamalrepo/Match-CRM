@@ -1,0 +1,24 @@
+[
+  {
+    "customerId": "USER_M_0001",
+    "suggestedId": "USER_F_0014",
+    "score": 0,
+    "weights": {},
+    "explanation": "Hi Uma, I came across your profile and found our backgrounds quite compatible. I'm a Designer at Tech Mahindra based in Jaipur. Would love to know more about you.",
+    "status": "sent",
+    "sentAt": null,
+    "createdAt": "2026-06-04T15:05:28.746Z",
+    "updatedAt": "2026-06-04T15:13:28.291Z"
+  },
+  {
+    "customerId": "USER_M_0001",
+    "suggestedId": "USER_F_0021",
+    "score": 0,
+    "weights": {},
+    "explanation": "Hi Yatrika, I came across your profile and found our backgrounds quite compatible. I'm a Designer at Tech Mahindra based in Jaipur. Would love to know more about you.",
+    "status": "sent",
+    "sentAt": null,
+    "createdAt": "2026-06-05T12:33:06.002Z",
+    "updatedAt": "2026-06-05T12:33:06.005Z"
+  }
+]

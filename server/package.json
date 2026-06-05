@@ -1,0 +1,30 @@
+{
+  "name": "matchmaker-api",
+  "version": "1.0.0",
+  "description": "Matchmaker Dashboard API - TDC Assignment",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "generate-profiles": "node src/data/profiles.js"
+  },
+  "keywords": [
+    "matchmaking",
+    "matrimonial",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "jwt-simple": "^0.5.6",
+    "openai": "^4.24.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
