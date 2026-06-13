@@ -5,7 +5,7 @@ A full-stack matrimonial matchmaking dashboard and algorithm designed for the TD
 ## 🎯 Features
 
 ### Dashboard
-- **Customer Management**: View all customers assigned to your portfolio with key information
+- **Customer Management**: View all customers assigned to your portfolio with key information 
 - **Advanced Search & Filtering**: Search by name, filter by gender, city, and age range
 - **Real-time Status Tracking**: Monitor customer status (Active, Paused, Matched)
 - **Profile Verification**: Track verification status of customer profiles
